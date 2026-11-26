@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct MountainGeneratorApp: App {
+struct EndlessPeaksAnimationsApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

@@ -1,6 +1,6 @@
-# Endless Peaks 🗻
+# Endless Peaks Animations 🗻
 
-<img src="Documentation/icon.png" alt="Endless Peaks icon" width="96" />
+<img src="Documentation/icon.png" alt="Endless Peaks Animations icon" width="96" />
 
 Generative mountain landscape animations for iOS and macOS (SwiftUI).
 

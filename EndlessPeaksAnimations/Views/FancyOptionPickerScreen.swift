@@ -188,10 +188,10 @@ struct FancyOptionPickerScreen: View {
             #endif
 
             #if os(macOS)
-                .navigationTitle("Endless Peaks")
+                .navigationTitle("EndlessPeaks")
 
             #else
-                .navigationTitle("Endless Peaks")
+                .navigationTitle("EndlessPeaks")
             #endif
 
             .navigationDestination(item: $navigateTo) { option in
@@ -216,6 +216,9 @@ struct FancyOptionPickerScreen: View {
     private var creditsFooter: some View {
         VStack(spacing: 8) {
             Divider()
+
+            Link("Privacy Policy", destination: URL(string: "https://www.jan-huber.ch/endless-peaks-animations/privacy-policy")!)
+                .font(.footnote)
 
             Text(
                 .init(

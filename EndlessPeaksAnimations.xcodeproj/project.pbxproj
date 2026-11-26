@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		3DD1CB682EF0A3F100F535B0 /* MountainGenerator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MountainGenerator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3DD1CB682EF0A3F100F535B0 /* EndlessPeaksAnimations.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EndlessPeaksAnimations.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		3DD1CB6A2EF0A3F100F535B0 /* MountainGenerator */ = {
+		3DD1CB6A2EF0A3F100F535B0 /* EndlessPeaksAnimations */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MountainGenerator;
+			path = EndlessPeaksAnimations;
 			sourceTree = "<group>";
 		};
 		3DE56D652F205907001C04B7 /* Documentation */ = {
@@ -37,7 +37,7 @@
 		3DD1CB5F2EF0A3F100F535B0 = {
 			isa = PBXGroup;
 			children = (
-				3DD1CB6A2EF0A3F100F535B0 /* MountainGenerator */,
+				3DD1CB6A2EF0A3F100F535B0 /* EndlessPeaksAnimations */,
 				3DD1CB692EF0A3F100F535B0 /* Products */,
 				3DE56D652F205907001C04B7 /* Documentation */,
 			);
@@ -46,7 +46,7 @@
 		3DD1CB692EF0A3F100F535B0 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3DD1CB682EF0A3F100F535B0 /* MountainGenerator.app */,
+				3DD1CB682EF0A3F100F535B0 /* EndlessPeaksAnimations.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -54,9 +54,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		3DD1CB672EF0A3F100F535B0 /* MountainGenerator */ = {
+		3DD1CB672EF0A3F100F535B0 /* EndlessPeaksAnimations */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3DD1CB732EF0A3F400F535B0 /* Build configuration list for PBXNativeTarget "MountainGenerator" */;
+			buildConfigurationList = 3DD1CB732EF0A3F400F535B0 /* Build configuration list for PBXNativeTarget "EndlessPeaksAnimations" */;
 			buildPhases = (
 				3DD1CB642EF0A3F100F535B0 /* Sources */,
 				3DD1CB652EF0A3F100F535B0 /* Frameworks */,
@@ -67,14 +67,14 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				3DD1CB6A2EF0A3F100F535B0 /* MountainGenerator */,
+				3DD1CB6A2EF0A3F100F535B0 /* EndlessPeaksAnimations */,
 				3DE56D652F205907001C04B7 /* Documentation */,
 			);
-			name = MountainGenerator;
+			name = EndlessPeaksAnimations;
 			packageProductDependencies = (
 			);
-			productName = MontainGenerator;
-			productReference = 3DD1CB682EF0A3F100F535B0 /* MountainGenerator.app */;
+			productName = EndlessPeaksAnimations;
+			productReference = 3DD1CB682EF0A3F100F535B0 /* EndlessPeaksAnimations.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -92,7 +92,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 3DD1CB632EF0A3F100F535B0 /* Build configuration list for PBXProject "MountainGenerator" */;
+			buildConfigurationList = 3DD1CB632EF0A3F100F535B0 /* Build configuration list for PBXProject "EndlessPeaksAnimations" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,7 +106,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				3DD1CB672EF0A3F100F535B0 /* MountainGenerator */,
+				3DD1CB672EF0A3F100F535B0 /* EndlessPeaksAnimations */,
 			);
 		};
 /* End PBXProject section */
@@ -251,18 +251,19 @@
 		3DD1CB742EF0A3F400F535B0 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "Endless Peaks Icon";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "Endless Peaks Animations Icon";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = Y78JQ299FM;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Endless Peaks";
+				INFOPLIST_KEY_CFBundleDisplayName = EndlessPeaks;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
@@ -278,7 +279,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = ch.janhuber.MountainGenerator;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -298,18 +299,19 @@
 		3DD1CB752EF0A3F400F535B0 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "Endless Peaks Icon";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "Endless Peaks Animations Icon";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = Y78JQ299FM;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Endless Peaks";
+				INFOPLIST_KEY_CFBundleDisplayName = EndlessPeaks;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
@@ -325,7 +327,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = ch.janhuber.MountainGenerator;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -345,7 +347,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		3DD1CB632EF0A3F100F535B0 /* Build configuration list for PBXProject "MountainGenerator" */ = {
+		3DD1CB632EF0A3F100F535B0 /* Build configuration list for PBXProject "EndlessPeaksAnimations" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3DD1CB712EF0A3F400F535B0 /* Debug */,
@@ -354,7 +356,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3DD1CB732EF0A3F400F535B0 /* Build configuration list for PBXNativeTarget "MountainGenerator" */ = {
+		3DD1CB732EF0A3F400F535B0 /* Build configuration list for PBXNativeTarget "EndlessPeaksAnimations" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3DD1CB742EF0A3F400F535B0 /* Debug */,
